@@ -1,7 +1,7 @@
 ### Adding features to the development branch
 1. Pull DEV BRANCH
-2. Create a new unique branch from DEV BRANCH for your target component or feature
-3. Develop your target component or feature (on this branch)
+2. Create a new unique local branch from DEV BRANCH for your target component or feature
+3. Develop your target component or feature locally (on this branch)
 4. Merge the unique branch into (local) DEV BRANCH
 5. Pull DEV BRANCH
 6. Check for merge conflicts & compatibility issues
