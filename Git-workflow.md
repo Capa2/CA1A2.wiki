@@ -9,7 +9,7 @@
 
 ### Testing features on the test branch
 8. Merge DEV BRANCH into TEST BRANCH
-9. Build & run tests for untested components and features (on this branch)
+9. Build & run tests for untested components and features
 10. Push to TEST BRANCH when a test has been established (regardless of succes/failure state).
 11. Check tests & code and resolve failed tests
 12. Pull test
