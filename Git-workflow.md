@@ -8,16 +8,15 @@
 7. Push DEV BRANCH
 
 ### Testing features on the test branch
+8. Pull TEST BRANCH
 8. Merge DEV BRANCH into TEST BRANCH
 9. Build & run tests for untested components and features
-10. Push to TEST BRANCH when a test has been established (regardless of succes/failure state).
 11. Check tests & code and resolve failed tests
-12. Pull test
+12. Pull TEST BRANCH 
 13. Check for merge conflicts & compatibility issues
-14. Push to test
+14. Push to TEST BRANCH 
 
 ### Adding complete & tested components to the main branch
-15. Complete step 1-14
 16. Pull MAIN BRANCH
 17. Merge TEST BRANCH into MAIN BRANCH
 18. Check for merge conflicts & compatibility issues
