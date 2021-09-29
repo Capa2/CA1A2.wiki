@@ -6,19 +6,10 @@
 5. Pull DEV BRANCH
 6. Check for merge conflicts & compatibility issues
 7. Push DEV BRANCH
-
-### Testing features on the test branch
-8. Pull TEST BRANCH
-8. Merge DEV BRANCH into TEST BRANCH
-9. Build & run tests for untested components and features
-11. Check tests & code and resolve failed tests
-12. Pull TEST BRANCH 
-13. Check for merge conflicts & compatibility issues
-14. Push to TEST BRANCH 
-
+8. Build & push tests
 ### Adding complete & tested components to the main branch
-16. Pull MAIN BRANCH
-17. Merge TEST BRANCH into MAIN BRANCH
-18. Check for merge conflicts & compatibility issues
-19. Push to MAIN BRANCH
-20. PARTY
+9. Pull MAIN BRANCH
+10. Merge TEST BRANCH into MAIN BRANCH
+11. Check for merge conflicts & compatibility issues
+12. Push to MAIN BRANCH
+13. PARTY
